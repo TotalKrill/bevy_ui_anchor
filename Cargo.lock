@@ -1831,7 +1831,7 @@ dependencies = [
 
 [[package]]
 name = "bevy_ui_anchor"
-version = "0.12.0"
+version = "0.13.0"
 dependencies = [
  "bevy",
 ]
